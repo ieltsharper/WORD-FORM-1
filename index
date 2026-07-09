@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CẤU TẠO TỪ - WORD FORMS</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            margin: 0 auto;
+            max-width: 1100px;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #2980b9;
+            padding-bottom: 5px;
+            margin-top: 1.5em;
+        }
+        h3 {
+            color: #34495e;
+            margin-top: 1.2em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #bdc3c7;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+            text-align: center;
+        }
+        td:first-child {
+            text-align: center;
+            font-weight: bold;
+        }
+        .note {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #e74c3c;
+            margin: 20px 0;
+        }
+        .exercise-title {
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #d35400;
+        }
+        ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 12px;
+        }
+        
+        /* Interactive Elements Styling */
+        .gap {
+            width: 50px;
+            border: none;
+            border-bottom: 2px solid #34495e;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1em;
+            color: #2980b9;
+            outline: none;
+            background: transparent;
+            margin: 0 5px;
+        }
+        .gap.correct {
+            border-bottom-color: #27ae60;
+            color: #27ae60;
+            background-color: #eaaf4;
+        }
+        .gap.incorrect {
+            border-bottom-color: #c0392b;
+            color: #c0392b;
+            background-color: #fdcfc;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        .options label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            padding: 5px;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+        .options label:hover {
+            background: #ecf0f1;
+        }
+        .options input[type="radio"] {
+            margin-right: 8px;
+            cursor: pointer;
+        }
+        
+        .correct-text {
+            color: #27ae60;
+            font-weight: bold;
+            background-color: #eafaf1;
+        }
+        .incorrect-text {
+            color: #c0392b;
+            text-decoration: line-through;
+            background-color: #fdedec;
+        }
+        
+        .submit-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 25px;
+            background-color: #2980b9;
+            color: white;
+            font-size: 1em;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .submit-btn:hover {
+            background-color: #1a5276;
+        }
+        .result-display {
+            display: inline-block;
+            margin-left: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .exercise-container {
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #ecf0f1;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CHUYÊN ĐỀ 14: CẤU TẠO TỪ - WORD FORMS</h1>
+
+    <h2>1. CÁCH CẤU TẠO CỦA TỪ</h2>
+
+    <h3>1. Cách cấu tạo của danh từ</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Quy tắc</th>
+                <th>Ví dụ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td><strong>V + ment</strong> → <strong>N</strong></td><td>develop (v) + ment = development (n): sự phát triển<br>entertain (v) + ment = entertainment (n): sự giải trí</td></tr>
+            <tr><td>2</td><td><strong>V + ance</strong> → <strong>N</strong></td><td>attend (v) + ance = attendance (n): sự tham dự<br>perform (v) + ance = performance (n): sự thực hiện, sự biểu diễn</td></tr>
+            <tr><td>3</td><td><strong>V + ion/ation</strong> → <strong>N</strong></td><td>invent (v) + ion = invention (n): sự phát minh<br>inform (v) + ion = information (n): thông tin</td></tr>
+            <tr><td>4</td><td><strong>V + age</strong> → <strong>N</strong></td><td>marry (v) + age = marriage (n): hôn nhân<br>carry (v) + age = carriage (n): sự chuyên chở hàng hoá, xe ngựa</td></tr>
+            <tr><td>5</td><td><strong>V + al</strong> → <strong>N</strong></td><td>survive (v) + al = survival (n): sự sống sót<br>arrive (v) + al = arrival (n): sự đến, tới</td></tr>
+            <tr><td>6</td><td><strong>V + ing</strong> → <strong>N</strong></td><td>teach (v) + ing = teaching (n): công việc dạy học<br>train (v) + ing = training (n): công việc đào tạo</td></tr>
+            <tr><td>7</td><td><strong>V + er</strong> → <strong>N</strong></td><td>work (v) + er = worker (n): công nhân<br>employ (v) + er = employer (n): ông chủ</td></tr>
+            <tr><td>8</td><td><strong>V + or</strong> → <strong>N</strong></td><td>act (v) + or = actor (n): diễn viên</td></tr>
+            <tr><td>9</td><td><strong>V + ress</strong> → <strong>N</strong></td><td>act (v) + ress = actress (n): nữ diễn viên<br>wait (v) + ress = waitress (n): nữ bồi bàn</td></tr>
+            <tr><td>10</td><td><strong>V + ant</strong> → <strong>N</strong></td><td>assist (v) + ant = assistant (n): trợ lí<br>depend (v) + ant = dependant (n): người phụ thuộc</td></tr>
+            <tr><td>11</td><td><strong>V + ee</strong> → <strong>N</strong></td><td>employ (v)+ ee = employee (n): công nhân<br>interview (v) + ee = interviewee (n): người đi phỏng vấn</td></tr>
+            <tr><td>12</td><td><strong>V + ledge</strong> → <strong>N</strong></td><td>know (v) + ledge = knowledge (n): sự hiểu biết, kiến thức</td></tr>
+            <tr><td>13</td><td><strong>V + ist</strong> → <strong>N</strong></td><td>type (v) + ist = typist (n): người đánh máy</td></tr>
+            <tr><td>14</td><td><strong>V + ar</strong> → <strong>N</strong></td><td>lie (v) + ar = liar (n): kẻ nói dối</td></tr>
+            <tr><td>15</td><td><strong>V + ence</strong> → <strong>N</strong></td><td>depend (v) + ence = dependence (n): sự phụ thuộc</td></tr>
+            <tr><td>16</td><td><strong>Adj + ness</strong> → <strong>N</strong></td><td>rich (a) + ness = richness (n): sự giàu có<br>polite (a) + ness = politeness (n): sự lịch sự</td></tr>
+            <tr><td>17</td><td><strong>Adj + ity</strong> → <strong>N</strong></td><td>able (a) + ity = ability (n): khả năng, năng lực<br>responsible (a) + ity = responsibility (n): trách nhiệm</td></tr>
+            <tr><td>18</td><td><strong>Adj + y</strong> → <strong>N</strong></td><td>honest (a) + y = honesty (n): sự thật thà</td></tr>
+            <tr><td>19</td><td><strong>Adj + ty</strong> → <strong>N</strong></td><td>certain (a) + ty = certainty (n): sự chắc chắn</td></tr>
+            <tr><td>20</td><td><strong>Adj + age</strong> → <strong>N</strong></td><td>short (a) + age = shortage (n): sự thiếu hụt</td></tr>
+            <tr><td>21</td><td><strong>Adj + cy</strong> → <strong>N</strong></td><td>proficient (a) + cy = proficiency (n): sự giỏi, sự thành thạo</td></tr>
+            <tr><td>22</td><td><strong>Adj + dom</strong> → <strong>N</strong></td><td>free (a) + doom = freedom (n): sự tự do</td></tr>
+            <tr><td>23</td><td><strong>Adj + ism</strong> → <strong>N</strong><br><strong>N1 + ism</strong> → <strong>N2</strong></td><td>social (a) + ism = socialism (n): chủ nghĩa xã hội<br>terror (n) + ism = terrorism (n): chủ nghĩa khủng bố</td></tr>
+            <tr><td>24</td><td><strong>Adj + th</strong> → <strong>N</strong></td><td>warm (a) + th = warmth (n): sự ấm áp, sự niềm nở<br>wide (a) + th = width (n): bề rộng, bề ngang</td></tr>
+            <tr><td>25</td><td><strong>N1 + hood</strong> → <strong>N2</strong></td><td>child (n) + hood = childhood (n): thời thơ ấu<br>neighbor (n) + hood = neighborhood (n): vùng lân cận</td></tr>
+            <tr><td>26</td><td><strong>N1 + ship</strong> → <strong>N2</strong></td><td>friend (n) + ship = friendship (n): tình bạn<br>member (n) + ship = membership (n): tư cách hội viên, số hội viên</td></tr>
+        </tbody>
+    </table>
+
+    <h3>2. Cách cấu tạo của động từ</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Quy tắc</th>
+                <th>Ví dụ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td><strong>Adj + en</strong> → <strong>V</strong></td><td>wide (a) + en = widen (v): mở rộng<br>short (a) + en = shorten (v): thu ngắn, rút ngắn</td></tr>
+            <tr><td>2</td><td><strong>En + Adj</strong> → <strong>V</strong></td><td>en + rich (a) = enrich (v): làm giàu<br>en + large (a) = enlarge (v): tăng lên, phóng to</td></tr>
+            <tr><td>3</td><td><strong>N + en</strong> → <strong>V</strong></td><td>length (n) + en = lengthen (v): làm dài ra, kéo dài ra</td></tr>
+            <tr><td>4</td><td><strong>Adj + ise/ize</strong> → <strong>V</strong></td><td>social (a) + ise/ize = socialize (v): xã hội hoá, hoà nhập<br>industrial (a) + ise/ize = industrialize (v): công nghiệp hoá</td></tr>
+            <tr><td>5</td><td><strong>N + fy</strong> → <strong>V</strong></td><td>beauty (n) + fy = beautify (v): làm đẹp</td></tr>
+        </tbody>
+    </table>
+
+    <h3>3. Cách cấu tạo của tính từ</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Quy tắc</th>
+                <th>Ví dụ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td><strong>N + ly</strong> → <strong>Adj</strong></td><td>friend (n) + ly = friendly (adj): thân thiện<br>love (n) + ly = lovely (a): đáng yêu</td></tr>
+            <tr><td>2</td><td><strong>N + ful</strong> → <strong>Adj</strong></td><td>care (n) + ful = careful (a): cẩn thận<br>success (n) + ful = successful (a): thành công</td></tr>
+            <tr><td>3</td><td><strong>N + less</strong> → <strong>Adj</strong></td><td>home (n) + less = homeless (a): vô gia cư<br>hope (n) + less = hopeless (a): vô vọng</td></tr>
+            <tr><td>4</td><td><strong>N + ic</strong> → <strong>Adj</strong></td><td>economy (n) + ic = economic (a): thuộc về kinh tế<br>history (n) + ic = historic (a): có tính chất lịch sử</td></tr>
+            <tr><td>5</td><td><strong>N + able</strong> → <strong>Adj</strong></td><td>reason (n) + able = reasonable (a): có lí, hợp lí<br>comfort (n) + able = comfortable (a): thoải mái</td></tr>
+            <tr><td>6</td><td><strong>N + ous</strong> → <strong>Adj</strong></td><td>danger (n) + ous = dangerous (a): nguy hiểm<br>industry (n) + ous = industrious (a): chăm chỉ</td></tr>
+            <tr><td>7</td><td><strong>N + some</strong> → <strong>Adj</strong></td><td>trouble (n) + some = troublesome (a): gây rắc rối, khó chịu<br>hand (n) + some = handsome (a): đẹp trai</td></tr>
+            <tr><td>8</td><td><strong>N + al</strong> → <strong>Adj</strong></td><td>nation (n) + al = national (a): thuộc quốc gia<br>nature (n) + al = natural (a): thuộc về tự nhiên</td></tr>
+            <tr><td>9</td><td><strong>N + ing/ed</strong> → <strong>Adj</strong></td><td>interest (n) + ing/ed = interesting /interested (a): thú vị/thích thú<br>bore (n) + ing/ed = boring/ bored (a): tẻ nhạt/buồn chán</td></tr>
+            <tr><td>10</td><td><strong>N + ern = Adj</strong></td><td>west (n) + ern = western (a): về phía tây, ở phía tây<br>south (n) + ern = southern (a): về phía nam, ở phía nam</td></tr>
+            <tr><td>11</td><td><strong>N + y = Adj</strong></td><td>rain (n) + y = rainy (a): có mưa<br>sun (n) + y = sunny (a): có nhiều ánh nắng</td></tr>
+            <tr><td>12</td><td><strong>N + ible = Adj</strong></td><td>response (n) + ible = responsible (a): có trách nhiệm</td></tr>
+            <tr><td>13</td><td><strong>V + ent</strong> → <strong>Adj</strong></td><td>depend (v) + ent = dependent (a): phụ thuộc</td></tr>
+            <tr><td>14</td><td><strong>V + ive</strong> → <strong>Adj</strong><br><strong>N + ive</strong> → <strong>Adj</strong></td><td>impress (v) + ive = impressive (a): ấn tượng<br>invent (v) + ive = inventive (a): có tài phát minh, có óc sáng tạo<br>expense (n) + ive = expensive (a): đắt</td></tr>
+            <tr><td>15</td><td><strong>N + like</strong> → <strong>Adj</strong></td><td>child (n) + like = childlike (a): như trẻ con, ngây thơ, thật thà<br>god (n) + like = godlike (n): như thần, như thánh</td></tr>
+            <tr><td>16</td><td><strong>N + ish</strong> → <strong>Adj</strong></td><td>fool (n) + ish = foolish (a): dại dột, ngu xuẩn<br>self (n) + ish = selfish (a): ích kỉ</td></tr>
+        </tbody>
+    </table>
+
+    <h3>4. Cách cấu tạo của trạng từ</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Quy tắc</th>
+                <th>Ví dụ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td><strong>Adj + ly</strong> → <strong>Adv</strong></td><td>slow (a) + ly = slowly (adv): một cách chậm chạp<br>rapid (a) + ly = rapidly (adv): một cách nhanh chóng</td></tr>
+        </tbody>
+    </table>
+
+    <div class="note">
+        <p><strong>* Lưu ý:</strong></p>
+        <table>
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Quy tắc</th>
+                    <th>Ví dụ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td><strong>N + ly</strong> → <strong>Adj</strong><br><strong>Adj+ ly</strong> → <strong>Adv</strong></td><td>like + ly = likely (a)<br>quick + ly = quickly (adv)</td></tr>
+                <tr><td>2</td><td><strong>V + al = N</strong><br><strong>N + al = Adj</strong></td><td>arrive + al = arrival (n)<br>nation + al = national (a)</td></tr>
+                <tr><td>3</td><td><strong>V + ing = N</strong><br><strong>N + ing= Adj</strong></td><td>teach + ing = teaching (n)<br>bore + ing = boring (a)</td></tr>
+                <tr><td>4</td><td><strong>Adj + y = N</strong><br><strong>N + y = Adj</strong></td><td>honest + y = honesty (n)<br>wind + y = windy (a)</td></tr>
+            </tbody>
+        </table>
+        <ul>
+            <li><strong>Fast</strong> vừa là tính từ vừa là trạng từ. Do đó, không có dạng "fastly".</li>
+            <li><strong>Hard</strong> (chăm chỉ, vất vả, cực nhọc) vừa là tính từ, vừa là trạng từ.<br><strong>+ Hardly</strong> mang nghĩa là hiếm khi, hầu như không chứ không mang nghĩa là chăm chỉ, vất vả.</li>
+            <li>Trạng từ của tính từ "good" là từ "well". Do đó, không có dạng "goodly".</li>
+        </ul>
+    </div>
+
+    <h2>5. Bài tập áp dụng</h2>
+    <div class="exercise-container" id="ex0">
+        <p><strong>Em hãy xác định dạng của những từ sau:</strong> (Gõ <code>n</code> cho danh từ, <code>v</code> cho động từ, <code>a</code> hoặc <code>adj</code> cho tính từ, <code>adv</code> cho trạng từ)</p>
+        <p><strong>Ví dụ: impression (<span style="color:#27ae60; font-weight:bold;"> n </span>), impress (<span style="color:#27ae60; font-weight:bold;"> v </span>), impressive (<span style="color:#27ae60; font-weight:bold;"> a </span>), impressively (<span style="color:#27ae60; font-weight:bold;"> adv </span>)</strong></p>
+        
+        <ol>
+            <li>beauty (<input type="text" class="gap" data-ans="n">), beautify (<input type="text" class="gap" data-ans="v">), beautiful (<input type="text" class="gap" data-ans="a|adj">), beautifully (<input type="text" class="gap" data-ans="adv">)</li>
+            <li>reasonable (<input type="text" class="gap" data-ans="a|adj">), reason (<input type="text" class="gap" data-ans="n|v">), reasonably (<input type="text" class="gap" data-ans="adv">)</li>
+            <li>industry (<input type="text" class="gap" data-ans="n">), industrial (<input type="text" class="gap" data-ans="a|adj">), industrialize (<input type="text" class="gap" data-ans="v">), industrious (<input type="text" class="gap" data-ans="a|adj">)</li>
+            <li>comfort (<input type="text" class="gap" data-ans="n|v">), comfortable (<input type="text" class="gap" data-ans="a|adj">), comfortably (<input type="text" class="gap" data-ans="adv">)</li>
+            <li>invite (<input type="text" class="gap" data-ans="v">), invitation (<input type="text" class="gap" data-ans="n">)</li>
+            <li>care (<input type="text" class="gap" data-ans="n|v">), careful (<input type="text" class="gap" data-ans="a|adj">), careless (<input type="text" class="gap" data-ans="a|adj">), care (<input type="text" class="gap" data-ans="n|v">), carefully (<input type="text" class="gap" data-ans="adv">), carelessly (<input type="text" class="gap" data-ans="adv">)</li>
+            <li>health (<input type="text" class="gap" data-ans="n">), healthy (<input type="text" class="gap" data-ans="a|adj">)</li>
+            <li>disappointment (<input type="text" class="gap" data-ans="n">), disappoint (<input type="text" class="gap" data-ans="v">), disappointing (<input type="text" class="gap" data-ans="a|adj">), disappointed (<input type="text" class="gap" data-ans="a|adj">)</li>
+            <li>nation (<input type="text" class="gap" data-ans="n">), national (<input type="text" class="gap" data-ans="a|adj">), nationalize (<input type="text" class="gap" data-ans="v">), nationality (<input type="text" class="gap" data-ans="n">)</li>
+            <li>act (<input type="text" class="gap" data-ans="v|n">), action (<input type="text" class="gap" data-ans="n">), activity (<input type="text" class="gap" data-ans="n">), active (<input type="text" class="gap" data-ans="a|adj">)</li>
+            <li>lazy (<input type="text" class="gap" data-ans="a|adj">), laziness (<input type="text" class="gap" data-ans="n">), lazily (<input type="text" class="gap" data-ans="adv">)</li>
+            <li>education (<input type="text" class="gap" data-ans="n">), educate (<input type="text" class="gap" data-ans="v">), educated (<input type="text" class="gap" data-ans="a|adj">), educative (<input type="text" class="gap" data-ans="a|adj">), educational (<input type="text" class="gap" data-ans="a|adj">)</li>
+            <li>success (<input type="text" class="gap" data-ans="n">), succeed (<input type="text" class="gap" data-ans="v">), successful (<input type="text" class="gap" data-ans="a|adj">), successfully (<input type="text" class="gap" data-ans="adv">)</li>
+            <li>pollute (<input type="text" class="gap" data-ans="v">), pollution (<input type="text" class="gap" data-ans="n">), pollutant (<input type="text" class="gap" data-ans="n">), polluted (<input type="text" class="gap" data-ans="a|adj">)</li>
+            <li>decide (<input type="text" class="gap" data-ans="v">), decision (<input type="text" class="gap" data-ans="n">), decisive (<input type="text" class="gap" data-ans="a|adj">)</li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkFillBlanks('ex0')">Submit Exercise</button>
+        <div id="ex0-result" class="result-display"></div>
+    </div>
+
+    <h2>2. TRẬT TỰ TỪ</h2>
+
+    <h3>1. Quy tắc</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Quy tắc</th>
+                <th>Ví dụ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>Sau to be (am/is/are/was/were) là tính từ.</td><td>The book is so interesting that I can't put it down.</td></tr>
+            <tr><td>2</td><td>Sau động từ là trạng từ.</td><td>He runs more quickly than me.</td></tr>
+            <tr><td>3</td><td>Sau V (tri giác) + adj<br>V (tri giác): hear, see, smell, taste, feel...</td><td>The food tastes delicious.</td></tr>
+            <tr><td>4</td><td>Sau look, seem, get, become, find, make… + adj.</td><td>She looks happier than yesterday.</td></tr>
+            <tr><td>5</td><td>Sau mạo từ (a/an/the) + N.</td><td>The development of industry causes air pollution.</td></tr>
+            <tr><td>6</td><td>Sau tính từ sở hữu (my/your/our/ his/her/their/its) là danh từ.</td><td>He failed the exam because of his laziness.</td></tr>
+            <tr><td>7</td><td>Sau sở hữu cách là danh từ.</td><td>Mai<strong>'s</strong> house is very nice.</td></tr>
+            <tr><td>8</td><td>Sau đại từ chỉ định (this/that/these/ those) + N.</td><td>This machine has been out of order.</td></tr>
+            <tr><td>9</td><td>Sau some/any/many/much + N.</td><td>There are many people waiting for the last bus.</td></tr>
+            <tr><td>10</td><td>Sau giới từ + N.</td><td>My parents are celebrating 30 years, of marriage next week.</td></tr>
+            <tr><td>11</td><td>Trước danh từ là tính từ.</td><td>Copperheads are poisonous snakes.</td></tr>
+            <tr><td>12</td><td>Trước tính từ là trạng từ.</td><td>The matter is comparatively complicated and sensitive.</td></tr>
+            <tr><td>13</td><td>Đứng đầu câu, ngăn cách với phần trong câu bằng dấu phẩy (,) là trạng từ.</td><td>Traditionally the positions of the women were in the kitchen.</td></tr>
+            <tr><td>14</td><td>Sau danh từ là danh từ.</td><td>This firm is known for its high quality products.</td></tr>
+            <tr><td>15</td><td>Sau bring/take/have/buy/sell... + N.</td><td>Money doesn't bring happiness to man.</td></tr>
+            <tr><td>16</td><td>Giữa hai động từ là trạng từ.</td><td>He will certainly die if you don't call a doctor.</td></tr>
+            <tr><td>17</td><td>Khi có "and/or/but" thì hai vế cân nhau (cùng chức năng từ loại/ngữ pháp/ ngữ nghĩa).</td><td>The International Red Cross helps people in need without any discrimination based on nationality, race, religion, class or political opinions.</td></tr>
+        </tbody>
+    </table>
+
+    <h3>2. Bài tập áp dụng</h3>
+
+    <div class="exercise-container" id="ex1">
+        <div class="exercise-title">Exercise 1: Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions</div>
+        <ol>
+            <li class="mcq-question" data-ans="B">Faraday made many _____ in the field of physics and chemistry.
+                <div class="options">
+                    <label><input type="radio" name="ex1_1" value="A"> A. discover</label>
+                    <label><input type="radio" name="ex1_1" value="B"> B. discoveries</label>
+                    <label><input type="radio" name="ex1_1" value="C"> C. discovered</label>
+                    <label><input type="radio" name="ex1_1" value="D"> D. discovering</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">Faraday was an _____ in Davy's laboratory.
+                <div class="options">
+                    <label><input type="radio" name="ex1_2" value="A"> A. assistance</label>
+                    <label><input type="radio" name="ex1_2" value="B"> B. assist</label>
+                    <label><input type="radio" name="ex1_2" value="C"> C. assistant</label>
+                    <label><input type="radio" name="ex1_2" value="D"> D. assisted</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="A">The generator is one of Faraday's most important _____ .
+                <div class="options">
+                    <label><input type="radio" name="ex1_3" value="A"> A. achievements</label>
+                    <label><input type="radio" name="ex1_3" value="B"> B. achievement</label>
+                    <label><input type="radio" name="ex1_3" value="C"> C. achieve</label>
+                    <label><input type="radio" name="ex1_3" value="D"> D. achieving</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">His _____ of the generator is very famous.
+                <div class="options">
+                    <label><input type="radio" name="ex1_4" value="A"> A. invent</label>
+                    <label><input type="radio" name="ex1_4" value="B"> B. inventive</label>
+                    <label><input type="radio" name="ex1_4" value="C"> C. invention</label>
+                    <label><input type="radio" name="ex1_4" value="D"> D. inventor</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">We will _____ our English vocabulary if we read English books every day.
+                <div class="options">
+                    <label><input type="radio" name="ex1_5" value="A"> A. rich</label>
+                    <label><input type="radio" name="ex1_5" value="B"> B. richness</label>
+                    <label><input type="radio" name="ex1_5" value="C"> C. enrich</label>
+                    <label><input type="radio" name="ex1_5" value="D"> D. richly</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">You study very well. It's _____ that you will fail the exam.
+                <div class="options">
+                    <label><input type="radio" name="ex1_6" value="A"> A. possible</label>
+                    <label><input type="radio" name="ex1_6" value="B"> B. impossible</label>
+                    <label><input type="radio" name="ex1_6" value="C"> C. possibility</label>
+                    <label><input type="radio" name="ex1_6" value="D"> D. impossibility</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="A">Lan always shares her _____ with me.
+                <div class="options">
+                    <label><input type="radio" name="ex1_7" value="A"> A. sadness</label>
+                    <label><input type="radio" name="ex1_7" value="B"> B. sad</label>
+                    <label><input type="radio" name="ex1_7" value="C"> C. sadly</label>
+                    <label><input type="radio" name="ex1_7" value="D"> D. unsad</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">These children have the _____ to imitate animals' voice.
+                <div class="options">
+                    <label><input type="radio" name="ex1_8" value="A"> A. able</label>
+                    <label><input type="radio" name="ex1_8" value="B"> B. ability</label>
+                    <label><input type="radio" name="ex1_8" value="C"> C. disable</label>
+                    <label><input type="radio" name="ex1_8" value="D"> D. disability</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Money doesn't bring _____ to man.
+                <div class="options">
+                    <label><input type="radio" name="ex1_9" value="A"> A. happy</label>
+                    <label><input type="radio" name="ex1_9" value="B"> B. happiness</label>
+                    <label><input type="radio" name="ex1_9" value="C"> C. happily</label>
+                    <label><input type="radio" name="ex1_9" value="D"> D. unhappy</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">Good students aren't _____ intelligent students.
+                <div class="options">
+                    <label><input type="radio" name="ex1_10" value="A"> A. necessary</label>
+                    <label><input type="radio" name="ex1_10" value="B"> B. necessity</label>
+                    <label><input type="radio" name="ex1_10" value="C"> C. necessarily</label>
+                    <label><input type="radio" name="ex1_10" value="D"> D. unnecessary</label>
+                </div>
+            </li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkMCQ('ex1')">Submit Exercise 1</button>
+        <div id="ex1-result" class="result-display"></div>
+    </div>
+
+    <div class="exercise-container" id="ex2">
+        <div class="exercise-title">Exercise 2: Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions</div>
+        <ol>
+            <li class="mcq-question" data-ans="B">I don't believe what he has just said. It is _____
+                <div class="options">
+                    <label><input type="radio" name="ex2_1" value="A"> A. reason</label>
+                    <label><input type="radio" name="ex2_1" value="B"> B. unreasonable</label>
+                    <label><input type="radio" name="ex2_1" value="C"> C. reasonably</label>
+                    <label><input type="radio" name="ex2_1" value="D"> D. reasoning</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">The teacher does everything in order to _____ her students.
+                <div class="options">
+                    <label><input type="radio" name="ex2_2" value="A"> A. courage</label>
+                    <label><input type="radio" name="ex2_2" value="B"> B. encourage</label>
+                    <label><input type="radio" name="ex2_2" value="C"> C. encouragement</label>
+                    <label><input type="radio" name="ex2_2" value="D"> D. encouraged</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">What is his _____ ? Is he American or English?
+                <div class="options">
+                    <label><input type="radio" name="ex2_3" value="A"> A. national</label>
+                    <label><input type="radio" name="ex2_3" value="B"> B. nationality</label>
+                    <label><input type="radio" name="ex2_3" value="C"> C. nationalize</label>
+                    <label><input type="radio" name="ex2_3" value="D"> D. international</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">You should spend your free time _____ .
+                <div class="options">
+                    <label><input type="radio" name="ex2_4" value="A"> A. useful</label>
+                    <label><input type="radio" name="ex2_4" value="B"> B. useless</label>
+                    <label><input type="radio" name="ex2_4" value="C"> C. usefully</label>
+                    <label><input type="radio" name="ex2_4" value="D"> D. uselessly</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Please decide what you want to do. You must make a _____
+                <div class="options">
+                    <label><input type="radio" name="ex2_5" value="A"> A. decide</label>
+                    <label><input type="radio" name="ex2_5" value="B"> B. decision</label>
+                    <label><input type="radio" name="ex2_5" value="C"> C. decisive</label>
+                    <label><input type="radio" name="ex2_5" value="D"> D. decisively</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">He is interested in the _____ of old buildings.
+                <div class="options">
+                    <label><input type="radio" name="ex2_6" value="A"> A. preserve</label>
+                    <label><input type="radio" name="ex2_6" value="B"> B. preservation</label>
+                    <label><input type="radio" name="ex2_6" value="C"> C. preservative</label>
+                    <label><input type="radio" name="ex2_6" value="D"> D. preserved</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">He has very high _____ of his only son.
+                <div class="options">
+                    <label><input type="radio" name="ex2_7" value="A"> A. expect</label>
+                    <label><input type="radio" name="ex2_7" value="B"> B. expectation</label>
+                    <label><input type="radio" name="ex2_7" value="C"> C. expected</label>
+                    <label><input type="radio" name="ex2_7" value="D"> D. expectedly</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">All of us need the _____ of fresh air.
+                <div class="options">
+                    <label><input type="radio" name="ex2_8" value="A"> A. provide</label>
+                    <label><input type="radio" name="ex2_8" value="B"> B. provided</label>
+                    <label><input type="radio" name="ex2_8" value="C"> C. provision</label>
+                    <label><input type="radio" name="ex2_8" value="D"> D. provisions</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Farmers need to _____ crops.
+                <div class="options">
+                    <label><input type="radio" name="ex2_9" value="A"> A. rotation</label>
+                    <label><input type="radio" name="ex2_9" value="B"> B. rotate</label>
+                    <label><input type="radio" name="ex2_9" value="C"> C. rotational</label>
+                    <label><input type="radio" name="ex2_9" value="D"> D. rotationally</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">We are discussing about a problem of great _____
+                <div class="options">
+                    <label><input type="radio" name="ex2_10" value="A"> A. important</label>
+                    <label><input type="radio" name="ex2_10" value="B"> B. importance</label>
+                    <label><input type="radio" name="ex2_10" value="C"> C. importantly</label>
+                    <label><input type="radio" name="ex2_10" value="D"> D. import</label>
+                </div>
+            </li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkMCQ('ex2')">Submit Exercise 2</button>
+        <div id="ex2-result" class="result-display"></div>
+    </div>
+
+    <div class="exercise-container" id="ex3">
+        <div class="exercise-title">Exercise 3: Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions</div>
+        <ol>
+            <li class="mcq-question" data-ans="B">He doesn't have a job. He is _____
+                <div class="options">
+                    <label><input type="radio" name="ex3_1" value="A"> A. employed</label>
+                    <label><input type="radio" name="ex3_1" value="B"> B. unemployed</label>
+                    <label><input type="radio" name="ex3_1" value="C"> C. employer</label>
+                    <label><input type="radio" name="ex3_1" value="D"> D. employee</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">The cost of _____ must be paid by the buyer.
+                <div class="options">
+                    <label><input type="radio" name="ex3_2" value="A"> A. carry</label>
+                    <label><input type="radio" name="ex3_2" value="B"> B. carriage</label>
+                    <label><input type="radio" name="ex3_2" value="C"> C. carrying</label>
+                    <label><input type="radio" name="ex3_2" value="D"> D. carried</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">We have to _____ the natural resources of our country.
+                <div class="options">
+                    <label><input type="radio" name="ex3_3" value="A"> A. conservation</label>
+                    <label><input type="radio" name="ex3_3" value="B"> B. conserve</label>
+                    <label><input type="radio" name="ex3_3" value="C"> C. conserved</label>
+                    <label><input type="radio" name="ex3_3" value="D"> D. conservational</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">The industrial _____ will lead to the country's prosperity.
+                <div class="options">
+                    <label><input type="radio" name="ex3_4" value="A"> A. develop</label>
+                    <label><input type="radio" name="ex3_4" value="B"> B. development</label>
+                    <label><input type="radio" name="ex3_4" value="C"> C. developing</label>
+                    <label><input type="radio" name="ex3_4" value="D"> D. developed</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">Forests must be managed _____
+                <div class="options">
+                    <label><input type="radio" name="ex3_5" value="A"> A. careless</label>
+                    <label><input type="radio" name="ex3_5" value="B"> B. careful</label>
+                    <label><input type="radio" name="ex3_5" value="C"> C. carefully</label>
+                    <label><input type="radio" name="ex3_5" value="D"> D. care</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Her _____ from school without any excuse made the teacher angry.
+                <div class="options">
+                    <label><input type="radio" name="ex3_6" value="A"> A. absent</label>
+                    <label><input type="radio" name="ex3_6" value="B"> B. absence</label>
+                    <label><input type="radio" name="ex3_6" value="C"> C. absently</label>
+                    <label><input type="radio" name="ex3_6" value="D"> D. absences</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">The little boy felt very _____ because his parents did not let him go with them.
+                <div class="options">
+                    <label><input type="radio" name="ex3_7" value="A"> A. disappoint</label>
+                    <label><input type="radio" name="ex3_7" value="B"> B. disappointment</label>
+                    <label><input type="radio" name="ex3_7" value="C"> C. disappointed</label>
+                    <label><input type="radio" name="ex3_7" value="D"> D. disappointing</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Your new dress makes you more _____
+                <div class="options">
+                    <label><input type="radio" name="ex3_8" value="A"> A. beauty</label>
+                    <label><input type="radio" name="ex3_8" value="B"> B. beautiful</label>
+                    <label><input type="radio" name="ex3_8" value="C"> C. beautify</label>
+                    <label><input type="radio" name="ex3_8" value="D"> D. beautifully</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">There are a lot of _____ differences in England.
+                <div class="options">
+                    <label><input type="radio" name="ex3_9" value="A"> A. region</label>
+                    <label><input type="radio" name="ex3_9" value="B"> B. regional</label>
+                    <label><input type="radio" name="ex3_9" value="C"> C. regionally</label>
+                    <label><input type="radio" name="ex3_9" value="D"> D. regions</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">The surgeons tried their best to save his life, but unfortunately the operation was _____
+                <div class="options">
+                    <label><input type="radio" name="ex3_10" value="A"> A. success</label>
+                    <label><input type="radio" name="ex3_10" value="B"> B. successful</label>
+                    <label><input type="radio" name="ex3_10" value="C"> C. unsuccessful</label>
+                    <label><input type="radio" name="ex3_10" value="D"> D. sucsessfully</label>
+                </div>
+            </li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkMCQ('ex3')">Submit Exercise 3</button>
+        <div id="ex3-result" class="result-display"></div>
+    </div>
+
+    <div class="exercise-container" id="ex4">
+        <div class="exercise-title">Exercise 4: Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions</div>
+        <ol>
+            <li class="mcq-question" data-ans="D">During his _____ the family lived in Cornwall.
+                <div class="options">
+                    <label><input type="radio" name="ex4_1" value="A"> A. child</label>
+                    <label><input type="radio" name="ex4_1" value="B"> B. childlike</label>
+                    <label><input type="radio" name="ex4_1" value="C"> C. childish</label>
+                    <label><input type="radio" name="ex4_1" value="D"> D. childhood</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="D">How many _____ were there in all?
+                <div class="options">
+                    <label><input type="radio" name="ex4_2" value="A"> A. compete</label>
+                    <label><input type="radio" name="ex4_2" value="B"> B. competitions</label>
+                    <label><input type="radio" name="ex4_2" value="C"> C. competitive</label>
+                    <label><input type="radio" name="ex4_2" value="D"> D. competitors</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">We won't buy the car until the _____ arises.
+                <div class="options">
+                    <label><input type="radio" name="ex4_3" value="A"> A. necessary</label>
+                    <label><input type="radio" name="ex4_3" value="B"> B. necessity</label>
+                    <label><input type="radio" name="ex4_3" value="C"> C. necessarily</label>
+                    <label><input type="radio" name="ex4_3" value="D"> D. unnecessary</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">_____ waste is one of the causes of air pollution.
+                <div class="options">
+                    <label><input type="radio" name="ex4_4" value="A"> A. Industrious</label>
+                    <label><input type="radio" name="ex4_4" value="B"> B. Industrial</label>
+                    <label><input type="radio" name="ex4_4" value="C"> C. industry</label>
+                    <label><input type="radio" name="ex4_4" value="D"> D. industrialization</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Mount Vesurius is an _____ volcano.
+                <div class="options">
+                    <label><input type="radio" name="ex4_5" value="A"> A. act</label>
+                    <label><input type="radio" name="ex4_5" value="B"> B. active</label>
+                    <label><input type="radio" name="ex4_5" value="C"> C. action</label>
+                    <label><input type="radio" name="ex4_5" value="D"> D. activity</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">He is confident enough to express his opinion _____
+                <div class="options">
+                    <label><input type="radio" name="ex4_6" value="A"> A. comfortable</label>
+                    <label><input type="radio" name="ex4_6" value="B"> B. comfort</label>
+                    <label><input type="radio" name="ex4_6" value="C"> C. comfortably</label>
+                    <label><input type="radio" name="ex4_6" value="D"> D. uncomfortable</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">She is so busy with _____ activities that she has no time for entertainment.
+                <div class="options">
+                    <label><input type="radio" name="ex4_7" value="A"> A. society</label>
+                    <label><input type="radio" name="ex4_7" value="B"> B. social</label>
+                    <label><input type="radio" name="ex4_7" value="C"> C. sociable</label>
+                    <label><input type="radio" name="ex4_7" value="D"> D. socialization</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="A">One day, young Faraday attended a lecture given by a _____ scientist, Sir Humphry Davy.
+                <div class="options">
+                    <label><input type="radio" name="ex4_8" value="A"> A. famous</label>
+                    <label><input type="radio" name="ex4_8" value="B"> B. fame</label>
+                    <label><input type="radio" name="ex4_8" value="C"> C. famously</label>
+                    <label><input type="radio" name="ex4_8" value="D"> D. infamous</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="A">He has been very interested in doing research on _____ since he was at high school.
+                <div class="options">
+                    <label><input type="radio" name="ex4_9" value="A"> A. Biology</label>
+                    <label><input type="radio" name="ex4_9" value="B"> B. biological</label>
+                    <label><input type="radio" name="ex4_9" value="C"> C. biologist</label>
+                    <label><input type="radio" name="ex4_9" value="D"> D. biologically</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">You are old enough to take _____ for what you have done.
+                <div class="options">
+                    <label><input type="radio" name="ex4_10" value="A"> A. responsible</label>
+                    <label><input type="radio" name="ex4_10" value="B"> B. responsibility</label>
+                    <label><input type="radio" name="ex4_10" value="C"> C. responsibly</label>
+                    <label><input type="radio" name="ex4_10" value="D"> D. irresponsible</label>
+                </div>
+            </li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkMCQ('ex4')">Submit Exercise 4</button>
+        <div id="ex4-result" class="result-display"></div>
+    </div>
+
+    <div class="exercise-container" id="ex5">
+        <div class="exercise-title">Exercise 5: Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions</div>
+        <ol>
+            <li class="mcq-question" data-ans="C">These quick and easy _____ can be effective in the short term, but they have a cost.
+                <div class="options">
+                    <label><input type="radio" name="ex5_1" value="A"> A. solve</label>
+                    <label><input type="radio" name="ex5_1" value="B"> B. solvable</label>
+                    <label><input type="radio" name="ex5_1" value="C"> C. solutions</label>
+                    <label><input type="radio" name="ex5_1" value="D"> D. solvability</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="D">He was looking at his parents _____ , waiting for recommendations.
+                <div class="options">
+                    <label><input type="radio" name="ex5_2" value="A"> A. obey</label>
+                    <label><input type="radio" name="ex5_2" value="B"> B. obedience</label>
+                    <label><input type="radio" name="ex5_2" value="C"> C. obedient</label>
+                    <label><input type="radio" name="ex5_2" value="D"> D. obediently</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">The interviews with parents showed that the vast majority were _____ of teachers.
+                <div class="options">
+                    <label><input type="radio" name="ex5_3" value="A"> A. support</label>
+                    <label><input type="radio" name="ex5_3" value="B"> B. supportive</label>
+                    <label><input type="radio" name="ex5_3" value="C"> C. supporter</label>
+                    <label><input type="radio" name="ex5_3" value="D"> D. supporting</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">It is _____ of you to leave the medicine where the children could reach it.
+                <div class="options">
+                    <label><input type="radio" name="ex5_4" value="A"> A. care</label>
+                    <label><input type="radio" name="ex5_4" value="B"> B. caring</label>
+                    <label><input type="radio" name="ex5_4" value="C"> C. careless</label>
+                    <label><input type="radio" name="ex5_4" value="D"> D. careful</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">For _____ reasons, passengers are requested not to leave any luggage unattended.
+                <div class="options">
+                    <label><input type="radio" name="ex5_5" value="A"> A. secure</label>
+                    <label><input type="radio" name="ex5_5" value="B"> B. securely</label>
+                    <label><input type="radio" name="ex5_5" value="C"> C. security</label>
+                    <label><input type="radio" name="ex5_5" value="D"> D. securing</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">The leader of the explorers had the great _____ in his native guide.
+                <div class="options">
+                    <label><input type="radio" name="ex5_6" value="A"> A. confident</label>
+                    <label><input type="radio" name="ex5_6" value="B"> B. confidence</label>
+                    <label><input type="radio" name="ex5_6" value="C"> C. confidential</label>
+                    <label><input type="radio" name="ex5_6" value="D"> D. confidentially</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">We are impressed by his _____ to help us with the hard mission.
+                <div class="options">
+                    <label><input type="radio" name="ex5_7" value="A"> A. will</label>
+                    <label><input type="radio" name="ex5_7" value="B"> B. willing</label>
+                    <label><input type="radio" name="ex5_7" value="C"> C. willingness</label>
+                    <label><input type="radio" name="ex5_7" value="D"> D. willingly</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">Although they are twins, they have almost the same appearance but they are seldom in _____
+                <div class="options">
+                    <label><input type="radio" name="ex5_8" value="A"> A. agree</label>
+                    <label><input type="radio" name="ex5_8" value="B"> B. agreeable</label>
+                    <label><input type="radio" name="ex5_8" value="C"> C. agreement</label>
+                    <label><input type="radio" name="ex5_8" value="D"> D. agreeably</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">The more _____ and positive you look, the better you will feel.
+                <div class="options">
+                    <label><input type="radio" name="ex5_9" value="A"> A. confide</label>
+                    <label><input type="radio" name="ex5_9" value="B"> B. confident</label>
+                    <label><input type="radio" name="ex5_9" value="C"> C. confidently</label>
+                    <label><input type="radio" name="ex5_9" value="D"> D. confidence</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="D">It is reported that humans are the main reason for most species' declines and habitat _____ and degradation are the leading threats.
+                <div class="options">
+                    <label><input type="radio" name="ex5_10" value="A"> A. destroy</label>
+                    <label><input type="radio" name="ex5_10" value="B"> B. destructive</label>
+                    <label><input type="radio" name="ex5_10" value="C"> C. destructor</label>
+                    <label><input type="radio" name="ex5_10" value="D"> D. destruction</label>
+                </div>
+            </li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkMCQ('ex5')">Submit Exercise 5</button>
+        <div id="ex5-result" class="result-display"></div>
+    </div>
+
+    <div class="exercise-container" id="ex6">
+        <div class="exercise-title">Exercise 6: Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions</div>
+        <ol>
+            <li class="mcq-question" data-ans="B">Many Vietnamese people _____ their lives for the revolutionary cause of the nation.
+                <div class="options">
+                    <label><input type="radio" name="ex6_1" value="A"> A. sacrifice</label>
+                    <label><input type="radio" name="ex6_1" value="B"> B. sacrificed</label>
+                    <label><input type="radio" name="ex6_1" value="C"> C. sacrificial</label>
+                    <label><input type="radio" name="ex6_1" value="D"> D. sacrificially</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">They had a _____ candlelit dinner last night and she accepted his proposal of marriage.
+                <div class="options">
+                    <label><input type="radio" name="ex6_2" value="A"> A. romance</label>
+                    <label><input type="radio" name="ex6_2" value="B"> B. romantic</label>
+                    <label><input type="radio" name="ex6_2" value="C"> C. romantically</label>
+                    <label><input type="radio" name="ex6_2" value="D"> D. romanticize</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="A">Are there any _____ between Vietnamese and American culture?
+                <div class="options">
+                    <label><input type="radio" name="ex6_3" value="A"> A. differences</label>
+                    <label><input type="radio" name="ex6_3" value="B"> B. different</label>
+                    <label><input type="radio" name="ex6_3" value="C"> C. differently</label>
+                    <label><input type="radio" name="ex6_3" value="D"> D. differential</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">Some people are concerned with physical _____ when choosing a wife or husband.
+                <div class="options">
+                    <label><input type="radio" name="ex6_4" value="A"> A. attractive</label>
+                    <label><input type="radio" name="ex6_4" value="B"> B. attraction</label>
+                    <label><input type="radio" name="ex6_4" value="C"> C. attractiveness</label>
+                    <label><input type="radio" name="ex6_4" value="D"> D. attractively</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">What could be more _____ than a wedding on a tropical island?
+                <div class="options">
+                    <label><input type="radio" name="ex6_5" value="A"> A. romance</label>
+                    <label><input type="radio" name="ex6_5" value="B"> B. romantic</label>
+                    <label><input type="radio" name="ex6_5" value="C"> C. romanticize</label>
+                    <label><input type="radio" name="ex6_5" value="D"> D. romanticism</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">In my hometown, many people still believe in _____ marriage.
+                <div class="options">
+                    <label><input type="radio" name="ex6_6" value="A"> A. contract</label>
+                    <label><input type="radio" name="ex6_6" value="B"> B. contractual</label>
+                    <label><input type="radio" name="ex6_6" value="C"> C. contracts</label>
+                    <label><input type="radio" name="ex6_6" value="D"> D. contracting</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Though their performance was not perfect yet, the students held the audience's _____ until the end.
+                <div class="options">
+                    <label><input type="radio" name="ex6_7" value="A"> A. attentive</label>
+                    <label><input type="radio" name="ex6_7" value="B"> B. attention</label>
+                    <label><input type="radio" name="ex6_7" value="C"> C. attentively</label>
+                    <label><input type="radio" name="ex6_7" value="D"> D. attentional</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="D">The survey will cover various ways of _____ the different attitudes toward love and marriage of today's youth.
+                <div class="options">
+                    <label><input type="radio" name="ex6_8" value="A"> A. determination</label>
+                    <label><input type="radio" name="ex6_8" value="B"> B. determine</label>
+                    <label><input type="radio" name="ex6_8" value="C"> C. determined</label>
+                    <label><input type="radio" name="ex6_8" value="D"> D. determining</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Both Asian and Western students seem _____ about how to answer the questionnaire of the survey.
+                <div class="options">
+                    <label><input type="radio" name="ex6_9" value="A"> A. confusedly</label>
+                    <label><input type="radio" name="ex6_9" value="B"> B. confused</label>
+                    <label><input type="radio" name="ex6_9" value="C"> C. confusing</label>
+                    <label><input type="radio" name="ex6_9" value="D"> D. confusion</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="D">She was _____ unaware of the embarrassing situation due to her different cultural background.
+                <div class="options">
+                    <label><input type="radio" name="ex6_10" value="A"> A. complete</label>
+                    <label><input type="radio" name="ex6_10" value="B"> B. completed</label>
+                    <label><input type="radio" name="ex6_10" value="C"> C. completing</label>
+                    <label><input type="radio" name="ex6_10" value="D"> D. completely</label>
+                </div>
+            </li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkMCQ('ex6')">Submit Exercise 6</button>
+        <div id="ex6-result" class="result-display"></div>
+    </div>
+
+    <div class="exercise-container" id="ex7">
+        <div class="exercise-title">Exercise 7: Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions</div>
+        <ol>
+            <li class="mcq-question" data-ans="B">What is more important to you, intelligence or _____ ?
+                <div class="options">
+                    <label><input type="radio" name="ex7_1" value="A"> A. attraction</label>
+                    <label><input type="radio" name="ex7_1" value="B"> B. attractiveness</label>
+                    <label><input type="radio" name="ex7_1" value="C"> C. attractive</label>
+                    <label><input type="radio" name="ex7_1" value="D"> D. attract</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="A">They started, as _____ gatherings but they have become increasingly formalized in the last few years.
+                <div class="options">
+                    <label><input type="radio" name="ex7_2" value="A"> A. informal</label>
+                    <label><input type="radio" name="ex7_2" value="B"> B. informally</label>
+                    <label><input type="radio" name="ex7_2" value="C"> C. informalize</label>
+                    <label><input type="radio" name="ex7_2" value="D"> D. informality</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Children who are isolated and lonely seem to have poor language and _____
+                <div class="options">
+                    <label><input type="radio" name="ex7_3" value="A"> A. communicate</label>
+                    <label><input type="radio" name="ex7_3" value="B"> B. communication</label>
+                    <label><input type="radio" name="ex7_3" value="C"> C. communicative</label>
+                    <label><input type="radio" name="ex7_3" value="D"> D. communicator</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="D">There is a wide range of _____ in the education system of the USA.
+                <div class="options">
+                    <label><input type="radio" name="ex7_4" value="A"> A. select</label>
+                    <label><input type="radio" name="ex7_4" value="B"> B. selective</label>
+                    <label><input type="radio" name="ex7_4" value="C"> C. selected</label>
+                    <label><input type="radio" name="ex7_4" value="D"> D. selection</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">As an _____ , Mr. Pike is very worried about the increasing of juvenile delinquency.
+                <div class="options">
+                    <label><input type="radio" name="ex7_5" value="A"> A. educate</label>
+                    <label><input type="radio" name="ex7_5" value="B"> B. education</label>
+                    <label><input type="radio" name="ex7_5" value="C"> C. educator</label>
+                    <label><input type="radio" name="ex7_5" value="D"> D. educative</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="A">He did not do well at school and left with few _____ qualifications.
+                <div class="options">
+                    <label><input type="radio" name="ex7_6" value="A"> A. academic</label>
+                    <label><input type="radio" name="ex7_6" value="B"> B. academy</label>
+                    <label><input type="radio" name="ex7_6" value="C"> C. academician</label>
+                    <label><input type="radio" name="ex7_6" value="D"> D. academically</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">The Minister of the Education and Training Department appeared on TV last night to _____ his new policy.
+                <div class="options">
+                    <label><input type="radio" name="ex7_7" value="A"> A. public</label>
+                    <label><input type="radio" name="ex7_7" value="B"> B. publicly</label>
+                    <label><input type="radio" name="ex7_7" value="C"> C. publicize</label>
+                    <label><input type="radio" name="ex7_7" value="D"> D. publicizing</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="C">He owed his success not to privilege but to self-education and a driving desire for _____ .
+                <div class="options">
+                    <label><input type="radio" name="ex7_8" value="A"> A. achieve</label>
+                    <label><input type="radio" name="ex7_8" value="B"> B. achiever</label>
+                    <label><input type="radio" name="ex7_8" value="C"> C. achievement</label>
+                    <label><input type="radio" name="ex7_8" value="D"> D. achievable</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">To Vietnamese students, the _____ examination to university is very difficult.
+                <div class="options">
+                    <label><input type="radio" name="ex7_9" value="A"> A. require</label>
+                    <label><input type="radio" name="ex7_9" value="B"> B. requirement</label>
+                    <label><input type="radio" name="ex7_9" value="C"> C. requisite</label>
+                    <label><input type="radio" name="ex7_9" value="D"> D. required</label>
+                </div>
+            </li>
+            <li class="mcq-question" data-ans="B">Despite many recent _____ advances, there are parts where schools are not equipped with computers.
+                <div class="options">
+                    <label><input type="radio" name="ex7_10" value="A"> A. technology</label>
+                    <label><input type="radio" name="ex7_10" value="B"> B. technological</label>
+                    <label><input type="radio" name="ex7_10" value="C"> C. technologically</label>
+                    <label><input type="radio" name="ex7_10" value="D"> D. technologist</label>
+                </div>
+            </li>
+        </ol>
+        <button type="button" class="submit-btn" onclick="checkMCQ('ex7')">Submit Exercise 7</button>
+        <div id="ex7-result" class="result-display"></div>
+    </div>
+
+    <script>
+        function checkFillBlanks(exId) {
+            const container = document.getElementById(exId);
+            const inputs = container.querySelectorAll('.gap');
+            let score = 0;
+            
+            inputs.forEach(input => {
+                const userAns = input.value.trim().toLowerCase();
+                const possibleAns = input.getAttribute('data-ans').toLowerCase().split('|');
+                
+                input.classList.remove('correct', 'incorrect');
+                
+                if (userAns !== '' && possibleAns.includes(userAns)) {
+                    input.classList.add('correct');
+                    score++;
+                } else {
+                    input.classList.add('incorrect');
+                }
+            });
+            
+            const resultDiv = document.getElementById(exId + '-result');
+            resultDiv.innerText = `Điểm: ${score} / ${inputs.length}`;
+            resultDiv.style.color = score === inputs.length ? '#27ae60' : '#c0392b';
+        }
+
+        function checkMCQ(exId) {
+            const container = document.getElementById(exId);
+            const questions = container.querySelectorAll('.mcq-question');
+            let score = 0;
+            
+            questions.forEach(q => {
+                const correctAns = q.getAttribute('data-ans');
+                const radios = q.querySelectorAll('input[type="radio"]');
+                let answered = false;
+                
+                // Reset styling
+                radios.forEach(r => r.closest('label').classList.remove('correct-text', 'incorrect-text'));
+                
+                radios.forEach(r => {
+                    if (r.checked) {
+                        answered = true;
+                        if (r.value === correctAns) {
+                            r.closest('label').classList.add('correct-text');
+                            score++;
+                        } else {
+                            r.closest('label').classList.add('incorrect-text');
+                            // Highlight the correct answer if the user got it wrong
+                            q.querySelector(`input[value="${correctAns}"]`).closest('label').classList.add('correct-text');
+                        }
+                    }
+                });
+                
+                // If skipped, still show the correct answer
+                if (!answered) {
+                    q.querySelector(`input[value="${correctAns}"]`).closest('label').classList.add('correct-text');
+                }
+            });
+            
+            const resultDiv = document.getElementById(exId + '-result');
+            resultDiv.innerText = `Điểm: ${score} / ${questions.length}`;
+            resultDiv.style.color = score === questions.length ? '#27ae60' : '#c0392b';
+        }
+    </script>
+</body>
+</html>
